@@ -1,6 +1,6 @@
 # Tienda API
 
-API REST de una tienda online pequeña: catálogo de productos, carrito, cupones de descuento y pedidos.
+API REST de una tienda online pequeña: catálogo de productos, carrito, cupones de descuento y pedidos. TEST
 
 Es el repositorio de prácticas del curso de Claude Code. Tiene tests, algún bug conocido y tareas pendientes, que están en los issues.
 
