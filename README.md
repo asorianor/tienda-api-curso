@@ -1,6 +1,6 @@
 # Tienda API
 
-API REST de una tienda online pequeña: catálogo de productos, carrito, cupones de descuento y pedidos.
+API REST de una tienda online pequeña: catálogo de productos, carrito, cupones de descuento y pedidos. TEST OTRO TEST
 
 Es el repositorio de prácticas del curso de Claude Code. Tiene tests, algún bug conocido y tareas pendientes, que están en los issues.
 
@@ -55,6 +55,7 @@ Las rutas de carrito y pedidos necesitan la cabecera `Authorization: Bearer <tok
 | `POST`   | `/api/orders`                | Crea un pedido con el contenido del carrito |
 | `GET`    | `/api/orders`                | Lista mis pedidos                           |
 | `GET`    | `/api/orders/:id`            | Devuelve un pedido                          |
+| `POST`   | `/api/orders/:id/cancel`     | Cancela un pedido pendiente                 |
 
 Ejemplo desde Git Bash, con el servidor arrancado:
 
